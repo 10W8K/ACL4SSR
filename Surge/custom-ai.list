@@ -1,0 +1,5 @@
+# 自定义走「🤖 AI 站点」组的域名（花云.conf 以 RULE-SET ... "🤖 AI 站点" 引用）
+# Hugging Face 只代理网页/API；hf.co 与 cdn-lfs.huggingface.co 在 custom-direct.list 直连（该 list 先于本 list）
+DOMAIN-SUFFIX,arena.ai
+DOMAIN-SUFFIX,lmarena.ai
+DOMAIN-SUFFIX,huggingface.co

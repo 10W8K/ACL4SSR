@@ -1,0 +1,8 @@
+# 自定义走美国节点的域名（花云.conf 以 RULE-SET ... "🇺🇲 美国节点" 引用）
+# IBKR：IB 相关域名统一走美国节点
+DOMAIN-SUFFIX,ibllc.com
+DOMAIN-SUFFIX,interactivebrokers.com
+# Meta
+DOMAIN-SUFFIX,meta.com
+# tsutsu API（必须先于 custom-hk.list 的 tsutsu.one 后缀规则）
+DOMAIN,api.tsutsu.one

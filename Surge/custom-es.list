@@ -1,0 +1,3 @@
+# 自定义走西班牙节点的域名（花云.conf 以 RULE-SET ... "🇪🇸 西班牙标准 IEPL 专线 1" 引用）
+DOMAIN-SUFFIX,wcc.best
+DOMAIN-SUFFIX,yoututz.top

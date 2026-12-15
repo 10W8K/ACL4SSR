@@ -1,0 +1,22 @@
+# 自定义直连域名（花云.conf 以 RULE-SET ... DIRECT 引用；放在最前面，确保先于 ChinaDomain / 供应商列表）
+# 银行类：必须走本地真实出口，走海外节点会被风控判定「网络环境异常」
+DOMAIN-SUFFIX,cmbc.com.cn
+DOMAIN-SUFFIX,cmbc.com
+# Oracle Cloud 注册：提交请求必须走本地真实出口，否则 oracle.list 会送去美国节点，与 Country=中国 冲突触发「资料不一致」
+DOMAIN-SUFFIX,oracle.com
+DOMAIN-SUFFIX,oraclecloud.com
+# 富途 / 牛牛：行情与交易直连（futu.list 走香港节点用于其他富途域名；本 list 必须先于 futu.list）
+DOMAIN-SUFFIX,futunn.com
+DOMAIN-SUFFIX,futuhk.com
+DOMAIN-SUFFIX,moomoo.com
+# Hugging Face：只代理网页/API（custom-ai.list），下载 CDN 直连省流量
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,cdn-lfs.huggingface.co
+# 其他需要直连的域名
+DOMAIN-SUFFIX,alfredapp.com
+DOMAIN-SUFFIX,wanfangdata.com.cn
+DOMAIN-SUFFIX,httpbin.org
+DOMAIN-SUFFIX,hostloc.com
+DOMAIN-SUFFIX,icloud.com.cn
+DOMAIN-SUFFIX,nero.com
+DOMAIN-SUFFIX,ip138.com

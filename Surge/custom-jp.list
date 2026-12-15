@@ -1,0 +1,6 @@
+# 自定义走日本节点的域名（花云.conf 以 RULE-SET ... "🇯🇵 日本节点" 引用）
+# reCAPTCHA 静态资源：google.list 不含 gstatic.com，国内直连加载不出来，跟 google.com 一起走日本节点
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,recaptcha.net
+# Starknet
+DOMAIN-SUFFIX,starknet.io

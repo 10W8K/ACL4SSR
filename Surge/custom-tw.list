@@ -1,0 +1,2 @@
+# 自定义走台湾节点的域名（花云.conf 以 RULE-SET ... "🇨🇳 台湾节点" 引用）
+DOMAIN-SUFFIX,v2rayssr.com

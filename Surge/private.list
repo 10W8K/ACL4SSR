@@ -1,9 +1,17 @@
-# private
-DOMAIN,miao.in
+# 内网 / 家宽 / 本机服务 —— 必须直连
+# 花云.conf [Rule] 以 RULE-SET ... DIRECT 引用；[Host] 里另有 miao.in / aliren.in / meow.in 的内网固钉
+# 家宽 WG：连回家时外层 UDP 到 DDNS 域名必须 DIRECT，否则被节点代走 → 握手时通时断；公网 IP 会变，只写域名不写 IP
+DOMAIN-SUFFIX,dscloud.me
+# Tailscale
+DOMAIN-SUFFIX,ts.net
+# 内网 split-horizon 域名（miao.in / aliren.in / meow.in）
 DOMAIN-SUFFIX,miao.in
-DOMAIN,dangui.io
-DOMAIN-SUFFIX,dangui.io
-DOMAIN,aliren.in
 DOMAIN-SUFFIX,aliren.in
-DOMAIN,meow.in
-DOMAIN-SUFFIX,meow.io
+DOMAIN-SUFFIX,meow.in
+# 其他私有域名
+DOMAIN-SUFFIX,dangui.io
+DOMAIN,here-we-goal.freeddns.org
+# 内网网段（WG / LAN），no-resolve 避免 DNS 解析
+IP-CIDR,10.10.99.0/24,no-resolve
+IP-CIDR,10.10.10.0/24,no-resolve
+IP-CIDR,192.168.4.0/24,no-resolve

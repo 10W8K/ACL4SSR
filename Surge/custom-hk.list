@@ -1,0 +1,17 @@
+# 自定义走香港节点的域名（花云.conf 以 RULE-SET ... "🇭🇰 香港节点" 引用）
+# AlipayHK 是香港服务，必须走香港出口；否则会被 ChinaDomain 的 DOMAIN-KEYWORD,alipay 判成国内直连（出口 IP 在上海，站点按大陆处理）
+DOMAIN-SUFFIX,alipayhk.com
+# 规则表 / 开发基础设施
+DOMAIN-SUFFIX,statically.io
+DOMAIN-SUFFIX,docker.io
+DOMAIN-SUFFIX,debian.org
+# 其他
+DOMAIN-SUFFIX,crush91.cc
+DOMAIN-SUFFIX,firecrawl.dev
+DOMAIN,5721004.xyz
+DOMAIN-SUFFIX,three.com.hk
+DOMAIN-SUFFIX,stream-link.online
+DOMAIN-SUFFIX,stream-link.live
+DOMAIN-SUFFIX,stream-link.org
+# 注意：api.tsutsu.one 走美国，在 custom-us.list（该 list 必须先于本 list，否则会被这条后缀规则吞掉）
+DOMAIN-SUFFIX,tsutsu.one
